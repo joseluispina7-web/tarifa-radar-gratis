@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T03:51:10.219Z",
+  "updatedAt": "2026-12-31T11:51:20.346Z",
   "summary": {
-    "generatedAt": "2026-12-31T03:51:10.219Z",
+    "generatedAt": "2026-12-31T11:51:20.346Z",
     "monitors": 3,
     "searches": 34,
-    "offers": 109,
-    "matches": 3,
-    "newMatches": 3,
+    "offers": 142,
+    "matches": 2,
+    "newMatches": 2,
     "priceDrops": 0,
     "sources": {
       "booking": {
         "searches": 5,
-        "offers": 19,
-        "matches": 2,
+        "offers": 57,
+        "matches": 1,
         "locationRejected": 0,
         "errors": 2,
         "skipped": 1
       },
       "google_hotels": {
         "searches": 2,
-        "offers": 3,
+        "offers": 1,
         "matches": 1,
         "locationRejected": 0,
         "errors": 0,
@@ -28,7 +28,7 @@
       },
       "agoda": {
         "searches": 9,
-        "offers": 14,
+        "offers": 12,
         "matches": 0,
         "locationRejected": 0,
         "errors": 1,
@@ -36,7 +36,7 @@
       },
       "bluepillow": {
         "searches": 9,
-        "offers": 63,
+        "offers": 62,
         "matches": 0,
         "locationRejected": 0,
         "errors": 1,
@@ -55,11 +55,37 @@
       {
         "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
         "monitorName": "Sesimbra",
-        "source": "google_hotels",
+        "source": "bluepillow",
         "dates": {
           "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
+          "checkOut": "2027-07-12",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "Zambujal Suites",
+        "message": "Bluepillow no confirmo el precio final (price_changed). El precio actualizado es 520.00 EUR."
+      },
+      {
+        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
+        "monitorName": "Sesimbra",
+        "source": "bluepillow",
+        "dates": {
+          "checkIn": "2027-07-07",
+          "checkOut": "2027-07-12",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "LightHouse Apartment",
+        "message": "Bluepillow no confirmo el precio final (price_changed). El precio actualizado es 632.50 EUR."
+      },
+      {
+        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
+        "monitorName": "Sesimbra",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
         "searchArea": "Palmela",
         "hotelName": "Rooms DP Setúbal",
@@ -71,9 +97,23 @@
         "monitorName": "Sesimbra",
         "source": "google_hotels",
         "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "Day Off Hostel",
+        "message": "Google no expuso un total final con impuestos en EUR.",
+        "kind": "verification_failed"
+      },
+      {
+        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
+        "monitorName": "Sesimbra",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
         "searchArea": "Palmela",
         "hotelName": "Travelers House",
@@ -85,37 +125,9 @@
         "monitorName": "Sesimbra",
         "source": "google_hotels",
         "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
-        },
-        "searchArea": "Palmela",
-        "hotelName": "ibis Setubal",
-        "message": "El hotel esta a 25.25 km y queda fuera del radio.",
-        "kind": "location_filtered"
-      },
-      {
-        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
-        "monitorName": "Sesimbra",
-        "source": "google_hotels",
-        "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
-        },
-        "searchArea": "Palmela",
-        "hotelName": "Casa Roaz",
-        "message": "No se pudo comprobar la distancia real de este hotel.",
-        "kind": "location_filtered"
-      },
-      {
-        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
-        "monitorName": "Sesimbra",
-        "source": "google_hotels",
-        "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
         "searchArea": "Palmela",
         "hotelName": "Campanile Lisboa Sud - Setubal",
@@ -127,9 +139,23 @@
         "monitorName": "Sesimbra",
         "source": "google_hotels",
         "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "Casa Roaz",
+        "message": "No se pudo comprobar la distancia real de este hotel.",
+        "kind": "location_filtered"
+      },
+      {
+        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
+        "monitorName": "Sesimbra",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
         "searchArea": "Palmela",
         "hotelName": "Suites & Apartments – DP Setubal",
@@ -141,9 +167,23 @@
         "monitorName": "Sesimbra",
         "source": "google_hotels",
         "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "Luna Esperanca Centro Hotel",
+        "message": "Google no expuso un total final con impuestos en EUR.",
+        "kind": "verification_failed"
+      },
+      {
+        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
+        "monitorName": "Sesimbra",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
         "searchArea": "Palmela",
         "hotelName": "Apartamento dúplex Bocage",
@@ -155,11 +195,24 @@
         "monitorName": "Sesimbra",
         "source": "bluepillow",
         "dates": {
-          "checkIn": "2027-07-06",
-          "checkOut": "2027-07-11",
-          "nights": 5
+          "checkIn": "2027-07-07",
+          "checkOut": "2027-07-13",
+          "nights": 6
         },
         "searchArea": "Sesimbra, Distrito de Setúbal, Portugal",
+        "hotelName": "Zambujal Suites",
+        "message": "Bluepillow no confirmo el precio final (price_changed). El precio actualizado es 624.00 EUR."
+      },
+      {
+        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
+        "monitorName": "Sesimbra",
+        "source": "bluepillow",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
         "hotelName": "Zambujal Suites",
         "message": "Bluepillow no confirmo el precio final (price_changed). El precio actualizado es 520.00 EUR."
       },
@@ -168,11 +221,11 @@
         "monitorName": "Sesimbra",
         "source": "bluepillow",
         "dates": {
-          "checkIn": "2027-07-06",
-          "checkOut": "2027-07-11",
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
           "nights": 5
         },
-        "searchArea": "Sesimbra, Distrito de Setúbal, Portugal",
+        "searchArea": "Palmela",
         "hotelName": "LightHouse Apartment",
         "message": "Bluepillow no confirmo el precio final (price_changed). El precio actualizado es 632.50 EUR."
       },
@@ -181,11 +234,11 @@
         "monitorName": "Comporta",
         "source": "google_hotels",
         "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
-        "searchArea": "Setúbal",
+        "searchArea": "Palmela",
         "hotelName": "Rooms DP Setúbal",
         "message": "No se pudo comprobar la distancia real de este hotel.",
         "kind": "location_filtered"
@@ -195,27 +248,84 @@
         "monitorName": "Comporta",
         "source": "google_hotels",
         "dates": {
-          "checkIn": "2027-07-07",
-          "checkOut": "2027-07-14",
-          "nights": 7
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
-        "searchArea": "Setúbal",
+        "searchArea": "Palmela",
+        "hotelName": "Day Off Hostel",
+        "message": "Google no expuso un total final con impuestos en EUR.",
+        "kind": "verification_failed"
+      },
+      {
+        "monitorId": "787552ea-debd-4c0a-84dc-c1f5ae4d73a5",
+        "monitorName": "Comporta",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
         "hotelName": "Travelers House",
         "message": "No se pudo comprobar la distancia real de este hotel.",
         "kind": "location_filtered"
       },
       {
-        "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
-        "monitorName": "Sesimbra",
-        "source": "bluepillow",
+        "monitorId": "787552ea-debd-4c0a-84dc-c1f5ae4d73a5",
+        "monitorName": "Comporta",
+        "source": "google_hotels",
         "dates": {
-          "checkIn": "2027-07-06",
-          "checkOut": "2027-07-12",
-          "nights": 6
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
         },
-        "searchArea": "Seixal",
-        "hotelName": "Zambujal Suites",
-        "message": "Bluepillow no confirmo el precio final (price_changed). El precio actualizado es 624.00 EUR."
+        "searchArea": "Palmela",
+        "hotelName": "Campanile Lisboa Sud - Setubal",
+        "message": "No se pudo comprobar la distancia real de este hotel.",
+        "kind": "location_filtered"
+      },
+      {
+        "monitorId": "787552ea-debd-4c0a-84dc-c1f5ae4d73a5",
+        "monitorName": "Comporta",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "Casa Roaz",
+        "message": "No se pudo comprobar la distancia real de este hotel.",
+        "kind": "location_filtered"
+      },
+      {
+        "monitorId": "787552ea-debd-4c0a-84dc-c1f5ae4d73a5",
+        "monitorName": "Comporta",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "Suites & Apartments – DP Setubal",
+        "message": "No se pudo comprobar la distancia real de este hotel.",
+        "kind": "location_filtered"
+      },
+      {
+        "monitorId": "787552ea-debd-4c0a-84dc-c1f5ae4d73a5",
+        "monitorName": "Comporta",
+        "source": "google_hotels",
+        "dates": {
+          "checkIn": "2027-07-08",
+          "checkOut": "2027-07-13",
+          "nights": 5
+        },
+        "searchArea": "Palmela",
+        "hotelName": "Luna Esperanca Centro Hotel",
+        "message": "Google no expuso un total final con impuestos en EUR.",
+        "kind": "verification_failed"
       }
     ],
     "nearbyErrors": [],
@@ -261,12 +371,12 @@
         "monitorName": "Madrid Laura",
         "source": "booking",
         "dates": {
-          "checkIn": "2026-10-27",
+          "checkIn": "2026-10-28",
           "checkOut": "2026-10-31",
-          "nights": 4,
+          "nights": 3,
           "flexibleWindowDays": 7,
           "flexibleCheckInStart": "2026-10-26",
-          "flexibleCheckInEnd": "2026-11-03"
+          "flexibleCheckInEnd": "2026-11-04"
         },
         "searchArea": "Madrid, Comunidad Autónoma de Madrid, España",
         "message": "Booking ha solicitado una comprobación del navegador; no se publican precios."
@@ -277,8 +387,8 @@
         "source": "booking",
         "dates": {
           "checkIn": "2027-06-13",
-          "checkOut": "2027-06-18",
-          "nights": 5,
+          "checkOut": "2027-06-20",
+          "nights": 7,
           "flexibleWindowDays": 7,
           "flexibleCheckInStart": "2027-06-06",
           "flexibleCheckInEnd": "2027-06-20"
@@ -289,15 +399,15 @@
     ],
     "timeBudgetReached": false,
     "stoppedEarlyMonitors": 0,
-    "durationMs": 96276,
+    "durationMs": 135090,
     "health": {
       "state": "healthy",
-      "startedAt": "2026-12-31T03:51:10.219Z",
-      "lastCompletedAt": "2026-12-31T03:51:10.219Z",
-      "previousCompletedAt": "2026-12-30T23:30:24.243Z",
-      "gapMinutes": 261,
+      "startedAt": "2026-12-31T11:51:20.346Z",
+      "lastCompletedAt": "2026-12-31T11:51:20.346Z",
+      "previousCompletedAt": "2026-12-31T03:51:10.219Z",
+      "gapMinutes": 480,
       "recoveredAfterInterruption": true,
-      "durationMs": 96276,
+      "durationMs": 135090,
       "completedNormally": true,
       "monitorsProcessed": 3,
       "searchesCompleted": 34
@@ -305,12 +415,12 @@
   },
   "health": {
     "state": "healthy",
-    "startedAt": "2026-12-31T03:51:10.219Z",
-    "lastCompletedAt": "2026-12-31T03:51:10.219Z",
-    "previousCompletedAt": "2026-12-30T23:30:24.243Z",
-    "gapMinutes": 261,
+    "startedAt": "2026-12-31T11:51:20.346Z",
+    "lastCompletedAt": "2026-12-31T11:51:20.346Z",
+    "previousCompletedAt": "2026-12-31T03:51:10.219Z",
+    "gapMinutes": 480,
     "recoveredAfterInterruption": true,
-    "durationMs": 96276,
+    "durationMs": 135090,
     "completedNormally": true,
     "monitorsProcessed": 3,
     "searchesCompleted": 34
@@ -319,7 +429,7 @@
     "0c0ff5bc-ca96-4fe2-8a82-7c7d187acced": {
       "monitorId": "0c0ff5bc-ca96-4fe2-8a82-7c7d187acced",
       "monitorName": "Madrid Laura",
-      "lastScanAt": "2026-12-31T03:51:10.219Z",
+      "lastScanAt": "2026-12-31T11:51:20.346Z",
       "lastSuccessAt": "2026-12-12T08:57:42.129Z",
       "searches": 4,
       "offers": 0,
@@ -334,9 +444,9 @@
           "errors": 1,
           "skipped": 1,
           "lastSkipReason": "cooldown",
-          "retryAt": "2026-12-31T04:06:10.219Z",
+          "retryAt": "2026-12-31T12:06:20.346Z",
           "state": "paused",
-          "consecutiveErrors": 69,
+          "consecutiveErrors": 70,
           "lastSuccessAt": "2026-12-12T08:57:38.713Z",
           "lastError": "Booking ha solicitado una comprobación del navegador; no se publican precios.",
           "dateCoverage": {
@@ -344,10 +454,10 @@
             "sweepStartDate": "2026-12-29",
             "totalCombinations": 65,
             "totalSearches": 65,
-            "startIndex": 3,
+            "startIndex": 4,
             "searchesCheckedThisRun": 1,
-            "nextIndex": 4,
-            "remainingSearchesInSweep": 61,
+            "nextIndex": 5,
+            "remainingSearchesInSweep": 60,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-29"
           }
@@ -370,10 +480,10 @@
             "sweepStartDate": "2026-12-26",
             "totalCombinations": 65,
             "totalSearches": 65,
-            "startIndex": 56,
+            "startIndex": 60,
             "searchesCheckedThisRun": 4,
-            "nextIndex": 60,
-            "remainingSearchesInSweep": 5,
+            "nextIndex": 64,
+            "remainingSearchesInSweep": 1,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-26"
           }
@@ -386,10 +496,10 @@
           "errors": 1,
           "skipped": 0,
           "state": "paused",
-          "consecutiveErrors": 215,
+          "consecutiveErrors": 216,
           "lastSuccessAt": "2026-10-28T01:31:20.515Z",
           "lastError": "Request validation failed — body.dates: check_in 2026-10-26 is in the past (today is 2026-12-31); confirm the year — natural-language references such as 'the weekend of June 2' or 'Memorial Day weekend' resolve to the next occurrence after today, not a past anniversary.",
-          "retryAt": "2026-12-31T04:06:10.219Z",
+          "retryAt": "2026-12-31T12:06:20.346Z",
           "dateCoverage": {
             "mode": "range",
             "sweepStartDate": "2026-10-28",
@@ -411,10 +521,10 @@
           "errors": 1,
           "skipped": 0,
           "state": "paused",
-          "consecutiveErrors": 215,
+          "consecutiveErrors": 216,
           "lastSuccessAt": "2026-10-28T01:31:20.515Z",
           "lastError": "Request validation failed — body.dates: check_in 2026-10-26 is in the past (today is 2026-12-31); confirm the year — natural-language references such as 'the weekend of June 2' or 'Memorial Day weekend' resolve to the next occurrence after today, not a past anniversary.",
-          "retryAt": "2026-12-31T04:06:10.219Z",
+          "retryAt": "2026-12-31T12:06:20.346Z",
           "dateCoverage": {
             "mode": "range",
             "sweepStartDate": "2026-10-28",
@@ -436,10 +546,10 @@
           "errors": 1,
           "skipped": 0,
           "state": "paused",
-          "consecutiveErrors": 215,
+          "consecutiveErrors": 216,
           "lastSuccessAt": "2026-10-28T01:31:20.515Z",
           "lastError": "Request validation failed — body.dates: check_in 2026-10-26 is in the past (today is 2026-12-31); confirm the year — natural-language references such as 'the weekend of June 2' or 'Memorial Day weekend' resolve to the next occurrence after today, not a past anniversary.",
-          "retryAt": "2026-12-31T04:06:10.219Z",
+          "retryAt": "2026-12-31T12:06:20.346Z",
           "dateCoverage": {
             "mode": "range",
             "sweepStartDate": "2026-10-28",
@@ -461,10 +571,10 @@
           "sweepStartDate": "2026-12-29",
           "totalCombinations": 65,
           "totalSearches": 65,
-          "startIndex": 3,
+          "startIndex": 4,
           "searchesCheckedThisRun": 1,
-          "nextIndex": 4,
-          "remainingSearchesInSweep": 61,
+          "nextIndex": 5,
+          "remainingSearchesInSweep": 60,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-29"
         },
@@ -473,10 +583,10 @@
           "sweepStartDate": "2026-12-26",
           "totalCombinations": 65,
           "totalSearches": 65,
-          "startIndex": 56,
+          "startIndex": 60,
           "searchesCheckedThisRun": 4,
-          "nextIndex": 60,
-          "remainingSearchesInSweep": 5,
+          "nextIndex": 64,
+          "remainingSearchesInSweep": 1,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-26"
         },
@@ -533,10 +643,10 @@
     "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13": {
       "monitorId": "2ce0ed25-2192-4dc4-a66c-3dc3176c6d13",
       "monitorName": "Sesimbra",
-      "lastScanAt": "2026-12-31T03:51:10.219Z",
-      "lastSuccessAt": "2026-12-31T03:52:41.307522Z",
+      "lastScanAt": "2026-12-31T11:51:20.346Z",
+      "lastSuccessAt": "2026-12-31T11:53:13.777457Z",
       "searches": 15,
-      "offers": 69,
+      "offers": 85,
       "matches": 0,
       "nearbyLocations": [
         "Seixal",
@@ -545,14 +655,14 @@
       "sources": {
         "google_hotels": {
           "searches": 1,
-          "offers": 1,
+          "offers": 0,
           "matches": 0,
           "locationRejected": 0,
           "errors": 0,
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -560,24 +670,24 @@
             "sweepStartDate": "2026-11-24",
             "totalCombinations": 168,
             "totalSearches": 168,
-            "startIndex": 110,
+            "startIndex": 111,
             "searchesCheckedThisRun": 1,
-            "nextIndex": 111,
-            "remainingSearchesInSweep": 57,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 56,
             "completedSweep": false,
             "nextSweepStartDate": "2026-11-24"
           }
         },
         "agoda": {
           "searches": 4,
-          "offers": 10,
+          "offers": 8,
           "matches": 0,
           "locationRejected": 0,
           "errors": 0,
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -585,10 +695,10 @@
             "sweepStartDate": "2026-12-24",
             "totalCombinations": 168,
             "totalSearches": 168,
-            "startIndex": 104,
+            "startIndex": 108,
             "searchesCheckedThisRun": 4,
-            "nextIndex": 108,
-            "remainingSearchesInSweep": 60,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 56,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-24"
           }
@@ -602,7 +712,7 @@
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -610,10 +720,10 @@
             "sweepStartDate": "2026-12-24",
             "totalCombinations": 168,
             "totalSearches": 168,
-            "startIndex": 104,
+            "startIndex": 108,
             "searchesCheckedThisRun": 4,
-            "nextIndex": 108,
-            "remainingSearchesInSweep": 60,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 56,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-24"
           }
@@ -627,7 +737,7 @@
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -635,17 +745,17 @@
             "sweepStartDate": "2026-12-24",
             "totalCombinations": 168,
             "totalSearches": 168,
-            "startIndex": 104,
+            "startIndex": 108,
             "searchesCheckedThisRun": 4,
-            "nextIndex": 108,
-            "remainingSearchesInSweep": 60,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 56,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-24"
           }
         },
         "booking": {
           "searches": 2,
-          "offers": 0,
+          "offers": 19,
           "matches": 0,
           "locationRejected": 0,
           "errors": 1,
@@ -653,7 +763,7 @@
           "coveredCheckIns": 15,
           "state": "degraded",
           "consecutiveErrors": 1,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "Booking ha solicitado una comprobación del navegador; no se publican precios.",
           "retryAt": "",
           "dateCoverage": {
@@ -661,10 +771,10 @@
             "sweepStartDate": "2026-12-25",
             "totalCombinations": 168,
             "totalSearches": 168,
-            "startIndex": 35,
+            "startIndex": 37,
             "searchesCheckedThisRun": 2,
-            "nextIndex": 37,
-            "remainingSearchesInSweep": 131,
+            "nextIndex": 39,
+            "remainingSearchesInSweep": 129,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-25"
           }
@@ -677,10 +787,10 @@
           "sweepStartDate": "2026-11-24",
           "totalCombinations": 168,
           "totalSearches": 168,
-          "startIndex": 110,
+          "startIndex": 111,
           "searchesCheckedThisRun": 1,
-          "nextIndex": 111,
-          "remainingSearchesInSweep": 57,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 56,
           "completedSweep": false,
           "nextSweepStartDate": "2026-11-24"
         },
@@ -689,10 +799,10 @@
           "sweepStartDate": "2026-12-24",
           "totalCombinations": 168,
           "totalSearches": 168,
-          "startIndex": 104,
+          "startIndex": 108,
           "searchesCheckedThisRun": 4,
-          "nextIndex": 108,
-          "remainingSearchesInSweep": 60,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 56,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-24"
         },
@@ -701,10 +811,10 @@
           "sweepStartDate": "2026-12-24",
           "totalCombinations": 168,
           "totalSearches": 168,
-          "startIndex": 104,
+          "startIndex": 108,
           "searchesCheckedThisRun": 4,
-          "nextIndex": 108,
-          "remainingSearchesInSweep": 60,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 56,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-24"
         },
@@ -713,10 +823,10 @@
           "sweepStartDate": "2026-12-24",
           "totalCombinations": 168,
           "totalSearches": 168,
-          "startIndex": 104,
+          "startIndex": 108,
           "searchesCheckedThisRun": 4,
-          "nextIndex": 108,
-          "remainingSearchesInSweep": 60,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 56,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-24"
         },
@@ -725,10 +835,10 @@
           "sweepStartDate": "2026-12-25",
           "totalCombinations": 168,
           "totalSearches": 168,
-          "startIndex": 35,
+          "startIndex": 37,
           "searchesCheckedThisRun": 2,
-          "nextIndex": 37,
-          "remainingSearchesInSweep": 131,
+          "nextIndex": 39,
+          "remainingSearchesInSweep": 129,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-25"
         }
@@ -738,10 +848,10 @@
         "sweepStartDate": "2026-12-24",
         "totalCombinations": 168,
         "totalSearches": 168,
-        "startIndex": 104,
+        "startIndex": 108,
         "searchesCheckedThisRun": 4,
-        "nextIndex": 108,
-        "remainingSearchesInSweep": 60,
+        "nextIndex": 112,
+        "remainingSearchesInSweep": 56,
         "completedSweep": false,
         "nextSweepStartDate": "2026-12-24"
       }
@@ -749,11 +859,11 @@
     "787552ea-debd-4c0a-84dc-c1f5ae4d73a5": {
       "monitorId": "787552ea-debd-4c0a-84dc-c1f5ae4d73a5",
       "monitorName": "Comporta",
-      "lastScanAt": "2026-12-31T03:51:10.219Z",
-      "lastSuccessAt": "2026-12-31T03:52:45.601263Z",
+      "lastScanAt": "2026-12-31T11:51:20.346Z",
+      "lastSuccessAt": "2026-12-31T11:53:34.437032Z",
       "searches": 15,
-      "offers": 40,
-      "matches": 3,
+      "offers": 57,
+      "matches": 2,
       "nearbyLocations": [
         "Setúbal",
         "Palmela",
@@ -763,15 +873,15 @@
       "sources": {
         "booking": {
           "searches": 2,
-          "offers": 19,
-          "matches": 2,
+          "offers": 38,
+          "matches": 1,
           "locationRejected": 0,
           "errors": 0,
           "skipped": 0,
           "coveredCheckIns": 30,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -779,24 +889,24 @@
             "sweepStartDate": "2026-12-23",
             "totalCombinations": 165,
             "totalSearches": 165,
-            "startIndex": 49,
+            "startIndex": 51,
             "searchesCheckedThisRun": 2,
-            "nextIndex": 51,
-            "remainingSearchesInSweep": 114,
+            "nextIndex": 53,
+            "remainingSearchesInSweep": 112,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-23"
           }
         },
         "google_hotels": {
           "searches": 1,
-          "offers": 2,
+          "offers": 1,
           "matches": 1,
           "locationRejected": 0,
           "errors": 0,
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -804,10 +914,10 @@
             "sweepStartDate": "2026-11-24",
             "totalCombinations": 165,
             "totalSearches": 165,
-            "startIndex": 110,
+            "startIndex": 111,
             "searchesCheckedThisRun": 1,
-            "nextIndex": 111,
-            "remainingSearchesInSweep": 54,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 53,
             "completedSweep": false,
             "nextSweepStartDate": "2026-11-24"
           }
@@ -821,7 +931,7 @@
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -829,10 +939,10 @@
             "sweepStartDate": "2026-12-24",
             "totalCombinations": 165,
             "totalSearches": 165,
-            "startIndex": 104,
+            "startIndex": 108,
             "searchesCheckedThisRun": 4,
-            "nextIndex": 108,
-            "remainingSearchesInSweep": 57,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 53,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-24"
           }
@@ -846,7 +956,7 @@
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -854,24 +964,24 @@
             "sweepStartDate": "2026-12-24",
             "totalCombinations": 165,
             "totalSearches": 165,
-            "startIndex": 104,
+            "startIndex": 108,
             "searchesCheckedThisRun": 4,
-            "nextIndex": 108,
-            "remainingSearchesInSweep": 57,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 53,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-24"
           }
         },
         "bluepillow": {
           "searches": 4,
-          "offers": 15,
+          "offers": 14,
           "matches": 0,
           "locationRejected": 0,
           "errors": 0,
           "skipped": 0,
           "state": "healthy",
           "consecutiveErrors": 0,
-          "lastSuccessAt": "2026-12-31T03:51:10.219Z",
+          "lastSuccessAt": "2026-12-31T11:51:20.346Z",
           "lastError": "",
           "retryAt": "",
           "dateCoverage": {
@@ -879,10 +989,10 @@
             "sweepStartDate": "2026-12-24",
             "totalCombinations": 165,
             "totalSearches": 165,
-            "startIndex": 104,
+            "startIndex": 108,
             "searchesCheckedThisRun": 4,
-            "nextIndex": 108,
-            "remainingSearchesInSweep": 57,
+            "nextIndex": 112,
+            "remainingSearchesInSweep": 53,
             "completedSweep": false,
             "nextSweepStartDate": "2026-12-24"
           }
@@ -895,10 +1005,10 @@
           "sweepStartDate": "2026-12-23",
           "totalCombinations": 165,
           "totalSearches": 165,
-          "startIndex": 49,
+          "startIndex": 51,
           "searchesCheckedThisRun": 2,
-          "nextIndex": 51,
-          "remainingSearchesInSweep": 114,
+          "nextIndex": 53,
+          "remainingSearchesInSweep": 112,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-23"
         },
@@ -907,10 +1017,10 @@
           "sweepStartDate": "2026-11-24",
           "totalCombinations": 165,
           "totalSearches": 165,
-          "startIndex": 110,
+          "startIndex": 111,
           "searchesCheckedThisRun": 1,
-          "nextIndex": 111,
-          "remainingSearchesInSweep": 54,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 53,
           "completedSweep": false,
           "nextSweepStartDate": "2026-11-24"
         },
@@ -919,10 +1029,10 @@
           "sweepStartDate": "2026-12-24",
           "totalCombinations": 165,
           "totalSearches": 165,
-          "startIndex": 104,
+          "startIndex": 108,
           "searchesCheckedThisRun": 4,
-          "nextIndex": 108,
-          "remainingSearchesInSweep": 57,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 53,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-24"
         },
@@ -931,10 +1041,10 @@
           "sweepStartDate": "2026-12-24",
           "totalCombinations": 165,
           "totalSearches": 165,
-          "startIndex": 104,
+          "startIndex": 108,
           "searchesCheckedThisRun": 4,
-          "nextIndex": 108,
-          "remainingSearchesInSweep": 57,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 53,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-24"
         },
@@ -943,10 +1053,10 @@
           "sweepStartDate": "2026-12-24",
           "totalCombinations": 165,
           "totalSearches": 165,
-          "startIndex": 104,
+          "startIndex": 108,
           "searchesCheckedThisRun": 4,
-          "nextIndex": 108,
-          "remainingSearchesInSweep": 57,
+          "nextIndex": 112,
+          "remainingSearchesInSweep": 53,
           "completedSweep": false,
           "nextSweepStartDate": "2026-12-24"
         }
@@ -956,10 +1066,10 @@
         "sweepStartDate": "2026-12-24",
         "totalCombinations": 165,
         "totalSearches": 165,
-        "startIndex": 104,
+        "startIndex": 108,
         "searchesCheckedThisRun": 4,
-        "nextIndex": 108,
-        "remainingSearchesInSweep": 57,
+        "nextIndex": 112,
+        "remainingSearchesInSweep": 53,
         "completedSweep": false,
         "nextSweepStartDate": "2026-12-24"
       }
@@ -972,187 +1082,72 @@
       "monitorName": "Comporta",
       "previousPrice": 0,
       "offer": {
-        "id": "/hotel/pt/la-maison-de-la-mer.es.html|2027-06-17|2027-06-23",
+        "id": "/hotel/pt/casa-em-palmela-setubal.es.html|2027-06-18|2027-06-23",
         "source": "booking",
-        "hotelName": "La maison de la mer",
-        "address": "Setúbal",
-        "checkIn": "2027-06-17",
+        "hotelName": "Casa em Palmela - Setúbal",
+        "address": "Palmela",
+        "checkIn": "2027-06-18",
         "checkOut": "2027-06-23",
-        "nights": 6,
-        "totalPrice": 196.1,
-        "nightlyPrice": 32.68,
-        "rateSubtotal": 184.81,
+        "nights": 5,
+        "totalPrice": 345.7,
+        "nightlyPrice": 69.14,
+        "rateSubtotal": 298.02,
         "additionalCharges": 0,
         "taxesText": "",
-        "stayText": "6 noches, 2 adultos",
+        "stayText": "5 noches, 2 adultos",
         "bookingBlockIds": [
-          "979072305_398108089_2_0_0"
+          "399577302_408699308_0_0_0"
         ],
         "priceVerified": true,
         "priceBasis": "booking_visible_final_total_v5",
         "stars": 0,
-        "guestRating": 6.9,
-        "reviewCount": 223,
-        "distanceKm": 16.54,
+        "guestRating": 8.8,
+        "reviewCount": 167,
+        "distanceKm": 22.9,
         "freeCancellation": true,
         "breakfastIncluded": false,
         "limitedAvailability": false,
         "propertyType": "hotel",
-        "amenities": [],
-        "mealPlan": "any",
-        "roomName": "Habitación Doble - 2 camas",
-        "sharedRoom": false,
-        "searchArea": "Setúbal",
-        "url": "https://www.booking.com/hotel/pt/la-maison-de-la-mer.es.html?ucfs=1&arphpl=1&checkin=2027-06-17&checkout=2027-06-23&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=b358a767d4e543830aeacb7c00281644&srepoch=1798689074&all_sr_blocks=979072305_398108089_2_0_0&highlighted_blocks=979072305_398108089_2_0_0&matching_block_id=979072305_398108089_2_0_0&sr_pri_blocks=979072305_398108089_2_0_0__18481&from=searchresults&selected_currency=EUR&sb_price_type=total&type=total&lang=es",
-        "candidateMatches": true,
-        "matches": true,
-        "latitude": 38.51558140371715,
-        "longitude": -8.865738321876519,
-        "distanceVerified": true,
-        "searchResultPrice": 184.81,
-        "bookingTableTotal": 196.1,
-        "bookingTablePriceConsistent": true,
-        "encodedStayTotal": 195.9,
-        "bookingPriceSource": "availability_table",
-        "excludedTaxRate": 0.06,
-        "excludedFixedCharges": 0,
-        "taxBreakdownText": "6% IVA",
-        "verificationRows": [
-          {
-            "blockId": "979072305_398108089_2_0_0",
-            "priceText": "€ 28 por noche\n€ 185\nPrecio € 185\n6 noches\nIncluido: suplemento de limpieza de € 15 por estancia\nNo incluido: 6% IVA",
-            "displayedPriceText": "",
-            "priceCellText": "€ 28 por noche\n€ 185\nPrecio € 185\n6 noches\nIncluido: suplemento de limpieza de € 15 por estancia\nNo incluido: 6% IVA",
-            "taxesText": "Incluido: suplemento de limpieza de € 15 por estancia No incluido: 6% IVA"
-          }
-        ],
-        "taxFallbackRate": 0.06,
-        "priceConfirmationCount": 2,
-        "firstObservedPrice": 196.1,
-        "priceChangedDuringConfirmation": false,
-        "priceConfirmedAt": "2026-12-31T03:51:35.185Z",
-        "marketMedianNightly": 44.46,
-        "marketSampleSize": 8,
-        "discountPercent": 26.5,
-        "marketErrorFareScore": 36,
-        "errorFareScore": 36,
-        "errorFareLevel": "good_price",
-        "errorFareIntelligenceVersion": 2,
-        "errorFareEvidence": [
-          "comparable_market",
-          "verified_price"
-        ],
-        "errorFareReason": "Precio inferior a alojamientos comparables.",
-        "priceHistory": [
-          {
-            "at": "2026-12-31T03:51:37.707Z",
-            "totalPrice": 196.1,
-            "nightlyPrice": 32.68,
-            "source": "booking",
-            "provider": ""
-          }
-        ],
-        "priceProof": {
-          "verifiedAt": "2026-12-31T03:51:35.185Z",
-          "source": "booking",
-          "provider": "",
-          "priceBasis": "booking_visible_final_total_v5",
-          "priceEvidence": "",
-          "totalPrice": 196.1,
-          "nightlyPrice": 32.68,
-          "confirmationCount": 2,
-          "taxesText": ""
-        },
-        "priceDropPercent": 0,
-        "preComparisonErrorFareScore": 36,
-        "comparisonGroupId": "2a813d60ee1a0a31",
-        "providerCount": 1,
-        "comparisonProviders": [
-          {
-            "source": "booking",
-            "totalPrice": 196.1,
-            "nightlyPrice": 32.68,
-            "url": "https://www.booking.com/hotel/pt/la-maison-de-la-mer.es.html?ucfs=1&arphpl=1&checkin=2027-06-17&checkout=2027-06-23&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=b358a767d4e543830aeacb7c00281644&srepoch=1798689074&all_sr_blocks=979072305_398108089_2_0_0&highlighted_blocks=979072305_398108089_2_0_0&matching_block_id=979072305_398108089_2_0_0&sr_pri_blocks=979072305_398108089_2_0_0__18481&from=searchresults&selected_currency=EUR&sb_price_type=total&type=total&lang=es",
-            "priceVerified": true
-          }
-        ],
-        "bestTotalPrice": 196.1,
-        "isBestPrice": true
-      },
-      "createdAt": "2026-12-31T03:51:37.707Z"
-    },
-    {
-      "type": "new_match",
-      "monitorId": "787552ea-debd-4c0a-84dc-c1f5ae4d73a5",
-      "monitorName": "Comporta",
-      "previousPrice": 0,
-      "offer": {
-        "id": "/hotel/pt/casa-eloy.es.html|2027-06-17|2027-06-23",
-        "source": "booking",
-        "hotelName": "Casa Eloy",
-        "address": "Setúbal",
-        "checkIn": "2027-06-17",
-        "checkOut": "2027-06-23",
-        "nights": 6,
-        "totalPrice": 264.01,
-        "nightlyPrice": 44,
-        "rateSubtotal": 226.42,
-        "additionalCharges": 24,
-        "taxesText": "",
-        "stayText": "6 noches, 2 adultos",
-        "bookingBlockIds": [
-          "254537501_329642443_2_0_0"
-        ],
-        "priceVerified": true,
-        "priceBasis": "booking_visible_final_total_v5",
-        "stars": 0,
-        "guestRating": 7,
-        "reviewCount": 485,
-        "distanceKm": 18.7,
-        "freeCancellation": false,
-        "breakfastIncluded": false,
-        "limitedAvailability": true,
-        "propertyType": "hotel",
         "amenities": [
-          "beach"
+          "parking"
         ],
         "mealPlan": "any",
-        "roomName": "Habitación Doble con baño privado",
+        "roomName": "1 cama doble",
         "sharedRoom": false,
-        "searchArea": "Setúbal",
-        "url": "https://www.booking.com/hotel/pt/casa-eloy.es.html?ucfs=1&arphpl=1&checkin=2027-06-17&checkout=2027-06-23&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=price&srpvid=b358a767d4e543830aeacb7c00281644&srepoch=1798689074&all_sr_blocks=254537501_329642443_2_0_0&highlighted_blocks=254537501_329642443_2_0_0&matching_block_id=254537501_329642443_2_0_0&sr_pri_blocks=254537501_329642443_2_0_0__22642&from=searchresults&selected_currency=EUR&sb_price_type=total&type=total&lang=es",
+        "searchArea": "Palmela",
+        "url": "https://www.booking.com/hotel/pt/casa-em-palmela-setubal.es.html?ucfs=1&arphpl=1&checkin=2027-06-18&checkout=2027-06-23&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=53e17c973345a792bd3f262c5bcffc88&srepoch=1798717885&all_sr_blocks=399577302_408699308_0_0_0&highlighted_blocks=399577302_408699308_0_0_0&matching_block_id=399577302_408699308_0_0_0&sr_pri_blocks=399577302_408699308_0_0_0__29802&from=searchresults&selected_currency=EUR&sb_price_type=total&type=total&lang=es",
         "candidateMatches": true,
         "matches": true,
-        "latitude": 38.524304,
-        "longitude": -8.897532,
+        "latitude": 38.5715839,
+        "longitude": -8.8845462,
         "distanceVerified": true,
-        "searchResultPrice": 226.42,
-        "bookingTableTotal": 263.56,
+        "searchResultPrice": 298.02,
+        "bookingTableTotal": 345.68,
         "bookingTablePriceConsistent": true,
-        "encodedStayTotal": 264.01,
+        "encodedStayTotal": 345.7,
         "bookingPriceSource": "encoded_stay_total",
-        "excludedTaxRate": 0.06,
-        "excludedFixedCharges": 24,
-        "taxBreakdownText": "6% IVA, Impuesto municipal de € 2 por persona y noche",
+        "excludedTaxRate": 0.16,
+        "excludedFixedCharges": 0,
+        "taxBreakdownText": "6% IVA, 10% Impuesto municipal",
         "verificationRows": [
           {
-            "blockId": "254537501_329642443_2_0_0",
-            "priceText": "€ 38 por noche\n€ 226\nPrecio € 226\n6 noches\nNo incluido: 6% IVA, Impuesto municipal de € 2 por persona y noche",
+            "blockId": "399577302_408699308_0_0_0",
+            "priceText": "€ 60 por noche\n€ 331 € 298 \nPrecio original € 331 Precio actual € 298\n5 noches\n-10%\nNo incluido: 6% IVA, 10% Impuesto municipal",
             "displayedPriceText": "",
-            "priceCellText": "€ 38 por noche\n€ 226\nPrecio € 226\n6 noches\nNo incluido: 6% IVA, Impuesto municipal de € 2 por persona y noche",
-            "taxesText": "No incluido: 6% IVA, Impuesto municipal de € 2 por persona y noche"
+            "priceCellText": "€ 60 por noche\n€ 331 € 298 \nPrecio original € 331 Precio actual € 298\n5 noches\n-10%\nNo incluido: 6% IVA, 10% Impuesto municipal",
+            "taxesText": "No incluido: 6% IVA, 10% Impuesto municipal"
           }
         ],
-        "taxFallbackRate": 0.06,
+        "taxFallbackRate": 0.16,
         "priceConfirmationCount": 2,
-        "firstObservedPrice": 264.01,
+        "firstObservedPrice": 345.7,
         "priceChangedDuringConfirmation": false,
-        "priceConfirmedAt": "2026-12-31T03:51:37.673Z",
-        "marketMedianNightly": 44.46,
-        "marketSampleSize": 8,
-        "discountPercent": 1,
-        "marketErrorFareScore": 1,
-        "errorFareScore": 1,
+        "priceConfirmedAt": "2026-12-31T11:51:45.931Z",
+        "marketMedianNightly": 88.41,
+        "marketSampleSize": 15,
+        "discountPercent": 21.8,
+        "marketErrorFareScore": 29,
+        "errorFareScore": 29,
         "errorFareLevel": "normal",
         "errorFareIntelligenceVersion": 2,
         "errorFareEvidence": [
@@ -1162,41 +1157,41 @@
         "errorFareReason": "Sin evidencia suficiente de una anomalia de precio.",
         "priceHistory": [
           {
-            "at": "2026-12-31T03:51:37.707Z",
-            "totalPrice": 264.01,
-            "nightlyPrice": 44,
+            "at": "2026-12-31T11:51:45.982Z",
+            "totalPrice": 345.7,
+            "nightlyPrice": 69.14,
             "source": "booking",
             "provider": ""
           }
         ],
         "priceProof": {
-          "verifiedAt": "2026-12-31T03:51:37.673Z",
+          "verifiedAt": "2026-12-31T11:51:45.931Z",
           "source": "booking",
           "provider": "",
           "priceBasis": "booking_visible_final_total_v5",
           "priceEvidence": "",
-          "totalPrice": 264.01,
-          "nightlyPrice": 44,
+          "totalPrice": 345.7,
+          "nightlyPrice": 69.14,
           "confirmationCount": 2,
           "taxesText": ""
         },
         "priceDropPercent": 0,
-        "preComparisonErrorFareScore": 1,
-        "comparisonGroupId": "4eff78a221cd0f6c",
+        "preComparisonErrorFareScore": 29,
+        "comparisonGroupId": "6b11f0a7fade8ba8",
         "providerCount": 1,
         "comparisonProviders": [
           {
             "source": "booking",
-            "totalPrice": 264.01,
-            "nightlyPrice": 44,
-            "url": "https://www.booking.com/hotel/pt/casa-eloy.es.html?ucfs=1&arphpl=1&checkin=2027-06-17&checkout=2027-06-23&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=price&srpvid=b358a767d4e543830aeacb7c00281644&srepoch=1798689074&all_sr_blocks=254537501_329642443_2_0_0&highlighted_blocks=254537501_329642443_2_0_0&matching_block_id=254537501_329642443_2_0_0&sr_pri_blocks=254537501_329642443_2_0_0__22642&from=searchresults&selected_currency=EUR&sb_price_type=total&type=total&lang=es",
+            "totalPrice": 345.7,
+            "nightlyPrice": 69.14,
+            "url": "https://www.booking.com/hotel/pt/casa-em-palmela-setubal.es.html?ucfs=1&arphpl=1&checkin=2027-06-18&checkout=2027-06-23&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=53e17c973345a792bd3f262c5bcffc88&srepoch=1798717885&all_sr_blocks=399577302_408699308_0_0_0&highlighted_blocks=399577302_408699308_0_0_0&matching_block_id=399577302_408699308_0_0_0&sr_pri_blocks=399577302_408699308_0_0_0__29802&from=searchresults&selected_currency=EUR&sb_price_type=total&type=total&lang=es",
             "priceVerified": true
           }
         ],
-        "bestTotalPrice": 264.01,
+        "bestTotalPrice": 345.7,
         "isBestPrice": true
       },
-      "createdAt": "2026-12-31T03:51:37.707Z"
+      "createdAt": "2026-12-31T11:51:45.982Z"
     },
     {
       "type": "new_match",
@@ -1204,33 +1199,33 @@
       "monitorName": "Comporta",
       "previousPrice": 0,
       "offer": {
-        "id": "google_hotels:97f03725f37b95a0|2027-07-07|2027-07-14",
+        "id": "google_hotels:97f03725f37b95a0|2027-07-08|2027-07-13",
         "source": "google_hotels",
-        "provider": "Super.com via Google Hotels",
+        "provider": "Booking.com via Google Hotels",
         "hotelName": "ibis Setubal",
         "address": "Rua Cidade de Porto Seguro, Setúbal, Portugal",
-        "checkIn": "2027-07-07",
-        "checkOut": "2027-07-14",
-        "nights": 7,
-        "totalPrice": 410.02,
-        "nightlyPrice": 58.57,
-        "displayedNightlyPrice": 58,
-        "rateSubtotal": 410.02,
-        "searchResultPrice": 410.02,
+        "checkIn": "2027-07-08",
+        "checkOut": "2027-07-13",
+        "nights": 5,
+        "totalPrice": 331.22,
+        "nightlyPrice": 66.24,
+        "displayedNightlyPrice": 56,
+        "rateSubtotal": 331.22,
+        "searchResultPrice": 331.22,
         "additionalCharges": 0,
         "taxesText": "Impuestos y tasas incluidos segun Google Hotels",
-        "stayText": "7 noches con impuestos y tasas incluidos",
+        "stayText": "5 noches con impuestos y tasas incluidos",
         "priceVerified": true,
         "priceBasis": "google_hotels_provider_all_inclusive_v8",
         "priceConfirmationCount": 2,
-        "priceConfirmedAt": "2026-12-31T03:52:37.755Z",
-        "stars": 3,
+        "priceConfirmedAt": "2026-12-31T11:52:57.349Z",
+        "stars": 4,
         "guestRating": 8,
         "reviewCount": 2312,
         "distanceKm": 18.08,
         "distanceVerified": true,
         "freeCancellation": false,
-        "breakfastIncluded": true,
+        "breakfastIncluded": false,
         "limitedAvailability": false,
         "propertyType": "apartment",
         "amenities": [
@@ -1238,14 +1233,13 @@
           "spa",
           "parking",
           "beach",
-          "breakfast",
           "air_conditioning"
         ],
-        "mealPlan": "breakfast",
+        "mealPlan": "any",
         "roomName": "",
         "sharedRoom": false,
-        "searchArea": "Setúbal",
-        "url": "https://www.google.com/travel/lodging/clk?pc=AG4O8JanrkfqR5F_BwLIeD0SX2oJcbM8pxSLUvDOUNsVn3pLxkRa5A6MiRmLygAmK1D4T_7-dDguyNE4RCsHG8mbwV4PrYA872mINLd2MTW-E01M8cuVcB5LnzSZv_O4cnUz-xmWV-7uYKLFpuh12C8RK-5DJ7yTgU5z3h76gDqoXnFu_GgLIfj6&pcurl=https://www.super.com/travel/transition/?data%3Dprice%3D396.2%2526total_price%3D402.04%2526retail_price%3D520.34%2526retail_total_price%3D528.01%2526surcharge%3D7.98%2526request_id%3D11171857998151342080%2526ps%3D1666741866%2526pb%3D0-slAkZlDjP06IhVxwa_7ObltJa3KeUcmFjbVciDaf5ragRHTJuaOQQiS-Leijp0iCnWOI867NQNtIdtm5zNnHJ_v5rbVYdjhDVDQJNWfpOWxvQpuslLN9jvuw4fy82h-1XHO7WcWEZwBYXDm-wEyQ%25253D%25253D%2526gha_pull_request%3DTrue%2526alwd_rand%3Dfalse%2526gt%3D1798678094%2526sg%3DnbQ6g%2526sid%3DGHA_MD4%2526cmab_id%3D33%2526ib%3Dfalse%2526pxa%3Dt%2526pxm%3D0.034150%2526pxf%3Dfalse%2526pxd%3Ds%2526all_inclusive%3Dfalse%26utm_source%3Dgha%26utm_content%3Dlocaluniversal%26currency%3DEUR%26user_country%3DUS%26verification%3Dfalse%26rate_rule_ids%3D%26date_type%3Dselected%26rate_rule_id%3Dsignedout_desktop%26display_currency%3DEUR%26display_all_inclusive_price%3D410.02%26checkin_at%3D2027-07-07%26checkout_at%3D2027-07-14%26provider_hotel_id%3D10004338960%26provider%3Dhtl%26num_adults%3D2%26children%3D%5B%5D%26hotel_campaign%3D%26utm_campaign%3D%26user_locale%3Des-US%26user_list_id%3D%26utm_medium%3Dorganic%26utm_id%3Dgha_organic&s=AK30zXY9I-qTVglo5gf07zoPvYX7",
+        "searchArea": "Palmela",
+        "url": "https://www.google.com/travel/lodging/clk?pc=AG4O8JacCGZ3Zd8R--pyebVyQDcbUuvT-c9DQBLVGi4FMz42a2ajFk0O5fF6B4Nf_crQod_XbFUPrKhKjwXatuLHRlhym4lVJSTrGEWtHwWsp6IUJNH_Enpno1Z2VN_FPzqeIhz9y8Zw8W_a4F2T0uTmmZQ6vcbp-XkMN-SXgraP7t2E9h5NTmq_O4sSbpP_tC0g&pcurl=https://www.booking.com/searchresults.es.html?dest_id%3D236732%26highlighted_hotels%3D236732%26dest_type%3Dhotel%26checkin%3D2027-07-08%26checkout%3D2027-07-13%26group_adults%3D2%26req_adults%3D2%26show_room%3D23673205_94356231_2_2_0%26lang%3Des%26selected_currency%3DEUR%26exrt%3D1.00000000%26ext_price_total%3D331.22%26ext_price_tax%3D37.61%26xfc%3DEUR%26hca%3Dm%26group_children%3D0%26req_children%3D0%26%26ts%3D1798524200%26no_rooms%3D1%26edgtid%3Dw31Qr8H7R_WmPb3WyEO9HA%26efpc%3DMRsjozGyOh8%26utm_source%3Dmetagha%26utm_medium%3Dlocaluniversal%26utm_campaign%3DUS%26utm_term%3Dhotel-236732%26utm_content%3Ddev-desktop_los-5_bw-189_dow-Thursday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20270708_ppt-0%26aid%3D2127486%26label%3Dmetagha-link-LUUS-hotel-236732_dev-desktop_los-5_bw-189_dow-Thursday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20270708_ppt-0&s=AK30zXaBg84tF0eHhfjfytupLqhX",
         "matches": true,
         "candidateMatches": true,
         "priceEvidence": "provider_link",
@@ -1264,42 +1258,42 @@
         "errorFareReason": "Sin evidencia suficiente de una anomalia de precio.",
         "priceHistory": [
           {
-            "at": "2026-12-31T03:52:37.755Z",
-            "totalPrice": 410.02,
-            "nightlyPrice": 58.57,
+            "at": "2026-12-31T11:53:21.264Z",
+            "totalPrice": 331.22,
+            "nightlyPrice": 66.24,
             "source": "google_hotels",
-            "provider": "Super.com via Google Hotels"
+            "provider": "Booking.com via Google Hotels"
           }
         ],
         "priceProof": {
-          "verifiedAt": "2026-12-31T03:52:37.755Z",
+          "verifiedAt": "2026-12-31T11:52:57.349Z",
           "source": "google_hotels",
-          "provider": "Super.com via Google Hotels",
+          "provider": "Booking.com via Google Hotels",
           "priceBasis": "google_hotels_provider_all_inclusive_v8",
           "priceEvidence": "provider_link",
-          "totalPrice": 410.02,
-          "nightlyPrice": 58.57,
+          "totalPrice": 331.22,
+          "nightlyPrice": 66.24,
           "confirmationCount": 2,
           "taxesText": "Impuestos y tasas incluidos segun Google Hotels"
         },
         "priceDropPercent": 0,
         "preComparisonErrorFareScore": 0,
-        "comparisonGroupId": "6adc66db9b88a085",
+        "comparisonGroupId": "446c2204f73433f8",
         "providerCount": 1,
         "comparisonProviders": [
           {
             "source": "google_hotels",
-            "provider": "Super.com via Google Hotels",
-            "totalPrice": 410.02,
-            "nightlyPrice": 58.57,
-            "url": "https://www.google.com/travel/lodging/clk?pc=AG4O8JanrkfqR5F_BwLIeD0SX2oJcbM8pxSLUvDOUNsVn3pLxkRa5A6MiRmLygAmK1D4T_7-dDguyNE4RCsHG8mbwV4PrYA872mINLd2MTW-E01M8cuVcB5LnzSZv_O4cnUz-xmWV-7uYKLFpuh12C8RK-5DJ7yTgU5z3h76gDqoXnFu_GgLIfj6&pcurl=https://www.super.com/travel/transition/?data%3Dprice%3D396.2%2526total_price%3D402.04%2526retail_price%3D520.34%2526retail_total_price%3D528.01%2526surcharge%3D7.98%2526request_id%3D11171857998151342080%2526ps%3D1666741866%2526pb%3D0-slAkZlDjP06IhVxwa_7ObltJa3KeUcmFjbVciDaf5ragRHTJuaOQQiS-Leijp0iCnWOI867NQNtIdtm5zNnHJ_v5rbVYdjhDVDQJNWfpOWxvQpuslLN9jvuw4fy82h-1XHO7WcWEZwBYXDm-wEyQ%25253D%25253D%2526gha_pull_request%3DTrue%2526alwd_rand%3Dfalse%2526gt%3D1798678094%2526sg%3DnbQ6g%2526sid%3DGHA_MD4%2526cmab_id%3D33%2526ib%3Dfalse%2526pxa%3Dt%2526pxm%3D0.034150%2526pxf%3Dfalse%2526pxd%3Ds%2526all_inclusive%3Dfalse%26utm_source%3Dgha%26utm_content%3Dlocaluniversal%26currency%3DEUR%26user_country%3DUS%26verification%3Dfalse%26rate_rule_ids%3D%26date_type%3Dselected%26rate_rule_id%3Dsignedout_desktop%26display_currency%3DEUR%26display_all_inclusive_price%3D410.02%26checkin_at%3D2027-07-07%26checkout_at%3D2027-07-14%26provider_hotel_id%3D10004338960%26provider%3Dhtl%26num_adults%3D2%26children%3D%5B%5D%26hotel_campaign%3D%26utm_campaign%3D%26user_locale%3Des-US%26user_list_id%3D%26utm_medium%3Dorganic%26utm_id%3Dgha_organic&s=AK30zXY9I-qTVglo5gf07zoPvYX7",
+            "provider": "Booking.com via Google Hotels",
+            "totalPrice": 331.22,
+            "nightlyPrice": 66.24,
+            "url": "https://www.google.com/travel/lodging/clk?pc=AG4O8JacCGZ3Zd8R--pyebVyQDcbUuvT-c9DQBLVGi4FMz42a2ajFk0O5fF6B4Nf_crQod_XbFUPrKhKjwXatuLHRlhym4lVJSTrGEWtHwWsp6IUJNH_Enpno1Z2VN_FPzqeIhz9y8Zw8W_a4F2T0uTmmZQ6vcbp-XkMN-SXgraP7t2E9h5NTmq_O4sSbpP_tC0g&pcurl=https://www.booking.com/searchresults.es.html?dest_id%3D236732%26highlighted_hotels%3D236732%26dest_type%3Dhotel%26checkin%3D2027-07-08%26checkout%3D2027-07-13%26group_adults%3D2%26req_adults%3D2%26show_room%3D23673205_94356231_2_2_0%26lang%3Des%26selected_currency%3DEUR%26exrt%3D1.00000000%26ext_price_total%3D331.22%26ext_price_tax%3D37.61%26xfc%3DEUR%26hca%3Dm%26group_children%3D0%26req_children%3D0%26%26ts%3D1798524200%26no_rooms%3D1%26edgtid%3Dw31Qr8H7R_WmPb3WyEO9HA%26efpc%3DMRsjozGyOh8%26utm_source%3Dmetagha%26utm_medium%3Dlocaluniversal%26utm_campaign%3DUS%26utm_term%3Dhotel-236732%26utm_content%3Ddev-desktop_los-5_bw-189_dow-Thursday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20270708_ppt-0%26aid%3D2127486%26label%3Dmetagha-link-LUUS-hotel-236732_dev-desktop_los-5_bw-189_dow-Thursday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20270708_ppt-0&s=AK30zXaBg84tF0eHhfjfytupLqhX",
             "priceVerified": true
           }
         ],
-        "bestTotalPrice": 410.02,
+        "bestTotalPrice": 331.22,
         "isBestPrice": true
       },
-      "createdAt": "2026-12-31T03:52:37.755Z"
+      "createdAt": "2026-12-31T11:53:21.264Z"
     }
   ]
 }
